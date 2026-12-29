@@ -1,1 +1,37 @@
+1. The options
 
+   OPTION 1
+
+A returns platform (software as a service) with tracking emails and refunds on carrier scan:
+
+What it changes:  The vendor claims refunds for customers in 3 days and 40% fewer contacts made to customer support staff.
+
+What delay or cost it removes: According to baseline data, customer wait time from label to money is at a median time of 9.1 days and 90th percentile of 14.7 days. This option drastically reduces customer wait time to 3 days.
+
+Price of adopting option 1: According to a vendor, through procurement, it will require a off-cost of $15,000 and a yearly cost of $46,800 to make this option operational.
+
+Concerns met: This option primarily meets the concerns of the customers by drastically reducing their wait time for a refund. It also meets the concerns of the customer support staff in terms of not being overwhelmed with excessive contact calls.
+              However, it doesn't meet the concerns of other stakeholders like the warehouse, finance or operations teams.
+
+At least four options, and among them: doing nothing, at least one that buys something, and at least one that changes the process. You may combine proposals, change one (another threshold, another scope), drop one, or add an option nobody priced (then you estimate its cost, and say it is your estimate).
+
+For each option:
+
+one sentence on what changes, for whom;
+which delay or cost it removes, with the finding it rests on (the table above, or your own notes);
+its price, with the source;
+whose concern it meets, and whose it does not.
+For doing nothing: what it costs Aurore per year if nothing changes, in contacts at least, and what stays true (the breaches, the January backlog).
+
+2. The gates
+The rules an option must pass, whatever its score. Decide which of the constraints above are gates, and say why. Then check every option against every gate in a small table: pass, fail, or pass with a condition. An option that fails a gate is out, with one sentence on why.
+
+3. The criteria
+Four to six criteria, each with:
+
+a weight (the weights add up to 100);
+what it measures;
+how a score from 1 to 5 is given, precisely enough that someone else would give the same score.
+Commit the criteria and their weights before you score anything. Your commit history then shows the order, which is the honest version of "I did not choose the weights to make my favourite win".
+
+Then score the options that passed the gates on every criterion except the financial one: that score comes from the model in step 03.
