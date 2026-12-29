@@ -56,15 +56,38 @@ Concerns met: This option primarily meets the concerns of the customers by drast
    Concerns met: This option primarily meets the concerns of loyalty customers who are rewarded for their loyalty status by giving them almost instantaneous refunds with near zero wait time in days. It also meets the concerns of customer support staff with lesser call volumes.
                   However, it doesn't meet the concerns of other stakeholders not involved in the refund process loop.
 
-
-   
-                
-
-
+               
 2. The gates
+
+   The four rules an option must pass are given as follows:
+
+David, finance: "Anything that removes my review above $500, or pays before we know the item came back." The review is an audit finding.
+
+The 14-day rule: refunds must be paid within 14 days of the item arriving. It is in the terms, written from consumer law, and two customers complained to the consumer authority last year.
+
+Camille: whatever is done must be running before the Christmas returns start.
+
+Inès, e-commerce: the mobile app ships in the fourth quarter. "Emails I can squeeze in, a portal I cannot."
+
+
+The proposal to build a returns portal and approvals workflow in-house has an associated constraint being that it will take the contractor team 6 months at the least to get the system up and running. This constraint serves as a gate because it points directly to 
+Camille's rule that whatever is being done must be up and running before the christmas returns start.
+
+To check every option against every gate in a small table below with pass and fail scores with or without a condition:
+
+Options                                                        Gates                                                          Pass / Fail / Pass with condition
+
+
+
+
+
+
+
+
+
 The rules an option must pass, whatever its score. Decide which of the constraints above are gates, and say why. Then check every option against every gate in a small table: pass, fail, or pass with a condition. An option that fails a gate is out, with one sentence on why.
 
-3. The criteria
+4. The criteria
 Four to six criteria, each with:
 
 a weight (the weights add up to 100);
