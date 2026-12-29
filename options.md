@@ -95,9 +95,21 @@ Refund loyalty members when the parcel is scanned at the warehouse, before inspe
                                                                                                      
 
 
+Based on the above table, only 3 options remain since one of the options (build a returns portal and approval workflow in-house) violates one of the gate rules (no portal).
+
                                                                                                       
                                                                                                                                                                                                                                                                                                  
 
+4.  The criteria
+Four to six criteria, each with a weight (the weights add up to 100);
+
+Criteria, with weights decided before scoring.
+Criterion	                                             Weight	                          How it is scored
+How fast is it live?	                                    35%	                            5 if live within a month
+Does it improve customer online experience? 	            25%	                            measured effect on online interaction experience for customers
+How expensive is the project? 	                        15%	                            5 for the highest, 1 for lowest
+Effort for the customer support staff 	                  15%	                            5 if reduced calls for the customer support staff
+Risk involved	                                          10%	                            5 if the effect is already proven somewhere
 
 
 
@@ -106,12 +118,8 @@ Refund loyalty members when the parcel is scanned at the warehouse, before inspe
 
 
 
-The rules an option must pass, whatever its score. Decide which of the constraints above are gates, and say why. Then check every option against every gate in a small table: pass, fail, or pass with a condition. An option that fails a gate is out, with one sentence on why.
 
-4. The criteria
-Four to six criteria, each with:
-
-a weight (the weights add up to 100);
+4. 
 what it measures;
 how a score from 1 to 5 is given, precisely enough that someone else would give the same score.
 Commit the criteria and their weights before you score anything. Your commit history then shows the order, which is the honest version of "I did not choose the weights to make my favourite win".
