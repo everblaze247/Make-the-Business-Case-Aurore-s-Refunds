@@ -36,6 +36,29 @@ Concerns met: This option primarily meets the concerns of the customers by drast
    What delay or costs it removes: It removes the incessant delays in between different stages where no one really knows what the hold up is. Better tracking of all returns and approvals will also cut costs in the long run.
 
    Price of adopting option 3: According to a contractor quote, it will require a one off-cost of $88,000 and a yearly cost of $14,400 to run (at a monthly cos of $1,200).
+
+   Concerns met: This option primarily meets the concerns of the customers by making the process of returning a parcel as seamless as possible. It also meets the concerns of the warehouse and finance teams as their efforts are more coordinated.
+              However, it doesn't meet the concerns of other stakeholders not involved in the refund process loop.
+
+
+
+   OPTION 4
+
+   Refund loyalty members when the parcel is scanned at the warehouse, before inspection
+
+   What it changes: This option suggests immediate refund of loyalty members when their parcels are scanned at the warehouse, even before inspection.
+                    Even though the label tool already supports this feature; the risk in adopting it involves refunding items that come back damaged or wrong (estimated at 1.5% of those refunds).
+
+   What delay or costs it removes: Immediate refund of loyalty members will drastically reduce the customer refund wait times to practically zero. It will also reduce the costs associated with customer contact calls (pegged at $6.50 per contact call).
+
+   Price of adopting option 4: According to Inés, the e-commerce product manager, it will require a one off-cost of $6,000 to implement but requires $0 to maintain on an annual basis.
+
+   Concerns met: This option primarily meets the concerns of loyalty customers who are rewarded for their loyalty status by giving them almost instantaneous refunds with near zero wait time in days. It also meets the concerns of customer support staff with lesser call volumes.
+                  However, it doesn't meet the concerns of other stakeholders not involved in the refund process loop.
+
+
+   
+   
    
    
 
