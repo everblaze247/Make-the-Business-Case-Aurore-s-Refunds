@@ -13,6 +13,22 @@ Price of adopting option 1: According to a vendor, through procurement, it will 
 Concerns met: This option primarily meets the concerns of the customers by drastically reducing their wait time for a refund. It also meets the concerns of the customer support staff in terms of not being overwhelmed with excessive contact calls.
               However, it doesn't meet the concerns of other stakeholders like the warehouse, finance or operations teams.
 
+
+   OPTION 2
+
+   Doing Nothing
+
+   What it changes: It changes absolutely nothing as the current status quo is maintained with no new changes implemented.
+
+   What delay or cost it removes: Since nothing is being done, choosing this option does not result in any delay or cost changes.
+
+   Price of adopting option 2: It will cost Aurore about $29,438.50 a year in refund contacts (based on 2025 data) from about 4,529 cases at $6.50 each.
+
+   What stays true if nothing is done: The yearly breaches will continue (2025 data puts breaches at about 261 cases) and the January backlog will continue unabated.
+
+
+              
+
 At least four options, and among them: doing nothing, at least one that buys something, and at least one that changes the process. You may combine proposals, change one (another threshold, another scope), drop one, or add an option nobody priced (then you estimate its cost, and say it is your estimate).
 
 For each option:
