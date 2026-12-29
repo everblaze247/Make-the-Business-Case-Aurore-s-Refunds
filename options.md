@@ -113,15 +113,17 @@ Risk involved	                                          10%	                    
 
 
 
+5. Scoring the options that passed the gates on every criterion except the financial one (how expense is the project):
+
+Option 1 (Buy a returns platform with tracking emails and refunds on carrier scan) criteria scores
+
+Criterion	                                             Weight	                         Score
+How fast is it live?	                                    30%	                            5
+Does it improve customer online experience? 	            25%	                            3
+Effort for the customer support staff 	                  20%	                            5
+Risk involved	                                          25%	                            4
 
 
 
 
 
-
-4. 
-what it measures;
-how a score from 1 to 5 is given, precisely enough that someone else would give the same score.
-Commit the criteria and their weights before you score anything. Your commit history then shows the order, which is the honest version of "I did not choose the weights to make my favourite win".
-
-Then score the options that passed the gates on every criterion except the financial one: that score comes from the model in step 03.
