@@ -75,7 +75,28 @@ Camille's rule that whatever is being done must be up and running before the chr
 
 To check every option against every gate in a small table below with pass and fail scores with or without a condition:
 
-Options                                                        Gates                                                          Pass / Fail / Pass with condition
+Options                                                                                                                 Gates                                                          Pass / Fail / Pass with condition
+
+Buy a returns platform (software as a service) with tracking emails and refunds on carrier scan              reviews funds above $500, 14 day refund rule                                            Pass
+                                                                                                             expedited start up before Christmas peak, no portal 
+                                                                                                      
+ 
+ Doing Nothing                                                                                               reviews funds above $500, 14 day refund rule                                            Pass
+                                                                                                             expedited start up before Christmas peak, no portal 
+                                                                                                     
+                                                                                                     
+Build a returns portal and approval workflow in-house                                                        reviews funds above $500, 14 day refund rule                                            Fail (one of the rules says no portal)
+                                                                                                             expedited start up before Christmas peak, no portal 
+                                                                                                     
+                                                                                                     
+Refund loyalty members when the parcel is scanned at the warehouse, before inspection                        reviews funds above $500, 14 day refund rule                                            Pass
+                                                                                                             expedited start up before Christmas peak, no portal 
+                                                                                                     
+                                                                                                     
+
+
+                                                                                                      
+                                                                                                                                                                                                                                                                                                 
 
 
 
