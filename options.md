@@ -2,9 +2,9 @@
 
    OPTION 1
 
-A returns platform (software as a service) with tracking emails and refunds on carrier scan:
+Buy a returns platform (software as a service) with tracking emails and refunds on carrier scan:
 
-What it changes:  The vendor claims refunds for customers in 3 days and 40% fewer contacts made to customer support staff.
+What it changes: The vendor claims refunds for customers in 3 days and 40% fewer contacts made to customer support staff.
 
 What delay or cost it removes: According to baseline data, customer wait time from label to money is at a median time of 9.1 days and 90th percentile of 14.7 days. This option drastically reduces customer wait time to 3 days.
 
@@ -25,6 +25,19 @@ Concerns met: This option primarily meets the concerns of the customers by drast
    Price of adopting option 2: It will cost Aurore about $29,438.50 a year in refund contacts (based on 2025 data) from about 4,529 cases at $6.50 each.
 
    What stays true if nothing is done: The yearly breaches will continue (2025 data puts breaches at about 261 cases) and the January backlog will continue unabated.
+
+
+   OPTION 3
+
+   Build a returns portal and approval workflow in-house
+
+   What it changes: it will require at least six months of a contractor team running it independently before it can be handed over to an internal Aurore team to go live at month 7. 
+   
+   What delay or costs it removes: It removes the incessant delays in between different stages where no one really knows what the hold up is. Better tracking of all returns and approvals will also cut costs in the long run.
+
+   Price of adopting option 3: According to a contractor quote, it will require a one off-cost of $88,000 and a yearly cost of $14,400 to run (at a monthly cos of $1,200).
+   
+   
 
 
               
