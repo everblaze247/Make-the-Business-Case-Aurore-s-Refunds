@@ -58,22 +58,8 @@ Concerns met: This option primarily meets the concerns of the customers by drast
 
 
    
-   
-   
-   
+                
 
-
-              
-
-At least four options, and among them: doing nothing, at least one that buys something, and at least one that changes the process. You may combine proposals, change one (another threshold, another scope), drop one, or add an option nobody priced (then you estimate its cost, and say it is your estimate).
-
-For each option:
-
-one sentence on what changes, for whom;
-which delay or cost it removes, with the finding it rests on (the table above, or your own notes);
-its price, with the source;
-whose concern it meets, and whose it does not.
-For doing nothing: what it costs Aurore per year if nothing changes, in contacts at least, and what stays true (the breaches, the January backlog).
 
 2. The gates
 The rules an option must pass, whatever its score. Decide which of the constraints above are gates, and say why. Then check every option against every gate in a small table: pass, fail, or pass with a condition. An option that fails a gate is out, with one sentence on why.
