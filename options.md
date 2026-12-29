@@ -124,6 +124,28 @@ Effort for the customer support staff 	                  20%	                   
 Risk involved	                                          25%	                            4
 
 
+Option 2 (Doing Nothing) criteria scores
+
+Criterion	                                             Weight	                         Score
+How fast is it live?	                                    Nil	                            Nil
+Does it improve customer online experience? 	            Nil	                            Nil 
+Effort for the customer support staff 	                  Nil                               Nil 	                            
+Risk involved	                                          Nil                               Nil
+
+
+Option 4 (Refund loyalty members when the parcel is scanned at the warehouse, before inspection) criteria scores
+
+Criterion	                                             Weight	                         Score
+How fast is it live?	                                    25%	                            5
+Does it improve customer online experience? 	            20%	                            4
+Effort for the customer support staff 	                  25%	                            5
+Risk involved	                                          30%	                            2
+
+
+
+
+
+
 
 
 
