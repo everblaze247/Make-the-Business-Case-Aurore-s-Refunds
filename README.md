@@ -33,8 +33,12 @@ The other constraints serve as criteria because they don't fulfill the requireme
 
 I estimated the contacts each option removes by careful consideration from all angles to find the best estimates.
 
-The repeat rate a customer who stops being slow gets, and how much of the gap you attribute to the wait;
-why your pessimistic values are plausible and not the worst case.
+The repeat rate a customer who stops being slow gets within 7 days, 8 to 14 days, over 14 days are carefully considered, including how much of the gap I attribute to the wait;
+
+My pessimistic values are plausible and not the worst case, because though they are not perfect, these values are achievable within a set timeframe if all available resources are dedicated to it.
+
+
+## Interview Script
 
 
 
