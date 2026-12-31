@@ -15,6 +15,10 @@ A link to the business model is found here:
 
 
 
+
+
+
+
 The README
 Your README.md summarises the case for a reviewer who has never heard of Aurore:
 
