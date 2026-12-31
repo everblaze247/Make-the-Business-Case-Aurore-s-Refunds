@@ -17,7 +17,11 @@ The options with their NPV and payback, in a table; a ## Sensitivity section: th
 
 ## Decisions
 
-Option 3 proposal () was dropped because it failed one of the gate rules 
+Option 3 proposal (Build a returns portal and approval workflow in-house) was dropped because it failed one of the gate rules (do not use a portal).
+
+The constraints I made gates are as follows:
+
+
 
 
 
