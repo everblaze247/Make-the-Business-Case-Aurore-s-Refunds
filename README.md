@@ -94,20 +94,3 @@ What I delegated (a first draft of the stories, the BPMN from your notes, a sens
 
 
 
-The README
-Your README.md summarises the case for a reviewer who has never heard of Aurore:
-
-one paragraph on the problem and the recommendation, with the numbers;
-a link to the model (the .xlsx in the repo, or the Google Sheets link with view access);
-the options with their NPV and payback, in a table;
-a ## Sensitivity section: the two assumptions that matter, the pessimistic case and your judgment of it;
-a ## Decisions section;
-the interview script (next steps).
-Decisions, in the README
-Under ## Decisions, two lines each:
-
-which priced proposals you dropped or changed, and why;
-which constraints you made gates, and why the others are criteria;
-how you estimated the contacts each option removes;
-which repeat rate a customer who stops being slow gets, and how much of the gap you attribute to the wait;
-why your pessimistic values are plausible and not the worst case.
