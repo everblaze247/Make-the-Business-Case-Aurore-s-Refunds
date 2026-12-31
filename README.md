@@ -21,6 +21,23 @@ Option 3 proposal (Build a returns portal and approval workflow in-house) was dr
 
 The constraints I made gates are as follows:
 
+David, finance: "Anything that removes my review above $500, or pays before we know the item came back." The review is an audit finding.
+
+The 14-day rule: refunds must be paid within 14 days of the item arriving. It is in the terms, written from consumer law, and two customers complained to the consumer authority last year.
+
+Camille: whatever is done must be running before the Christmas returns start.
+
+Inès, e-commerce: the mobile app ships in the fourth quarter. "Emails I can squeeze in, a portal I cannot."
+
+The other constraints serve as criteria because they don't fulfill the requirements of being called gates.
+
+I estimated the contacts each option removes by careful consideration from all angles to find the best estimates.
+
+The repeat rate a customer who stops being slow gets, and how much of the gap you attribute to the wait;
+why your pessimistic values are plausible and not the worst case.
+
+
+
 
 
 
