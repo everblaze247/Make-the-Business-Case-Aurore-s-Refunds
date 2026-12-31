@@ -4,7 +4,13 @@ I will choose the options and the criteria myself, price them in a spreadsheet w
 
 Aurore as a business entity is looking for a cost-effective solution to solve its customer refunds delay issue. 
 
-After considering relevant options, my recommendation is to implement a 
+After considering relevant options, my recommendation is to buy a returns platform (software as a service) with tracking emails and refunds on carrier scan. A trusted vendor will be tasked with procurement to get the deal done for an initial one off cost of $15,000 and $46,800 per year thereafter.
+
+The project yields about $13,500 in net present value over three years, payback in 18 months. I need your approval for $10,000 now and $3,500 a year, to go livE before the christmas peak period commences.
+
+Once the project is up and running, it costs about $3,900 a month to keep it operational. Immediate gains as the vendor claims are refunds in 3 days and 40% fewer contacts.
+
+A link to the business model is found here:  
 
 
 
