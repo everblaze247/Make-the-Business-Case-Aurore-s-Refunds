@@ -12,6 +12,15 @@ Once the project is up and running, it costs about $3,900 a month to keep it ope
 
 A link to the business model is found here:  https://docs.google.com/spreadsheets/d/1Jebf4srOqFMihhv8uHRo0NQXCjoPynQXEH-PT-UeMiw/edit?usp=sharing
 
+The options with their NPV and payback, in a table; a ## Sensitivity section: the two assumptions that matter, the pessimistic case and my judgment of it are found in the above model.
+
+
+## Decisions
+
+
+
+
+
 
 
 
