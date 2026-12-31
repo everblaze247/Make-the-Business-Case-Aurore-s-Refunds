@@ -10,7 +10,11 @@ The project yields about $13,500 in net present value over three years, payback 
 
 Once the project is up and running, it costs about $3,900 a month to keep it operational. Immediate gains as the vendor claims are refunds in 3 days and 40% fewer contacts.
 
-A link to the business model is found here:  
+A link to the business model is found here:  https://docs.google.com/spreadsheets/d/1Jebf4srOqFMihhv8uHRo0NQXCjoPynQXEH-PT-UeMiw/edit?usp=sharing
+
+
+
+
 
 
 
